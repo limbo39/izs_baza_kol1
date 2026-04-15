@@ -1,0 +1,6 @@
+X0010
+Zdarzenie losowe to:
+to zdarzenie warunkowe
+to inna nazwa zdarzenia elementarnego
+to zbiór zdarzeń elementarnych
+to zdarzenie przeciwne

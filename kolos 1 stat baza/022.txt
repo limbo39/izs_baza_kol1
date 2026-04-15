@@ -1,0 +1,6 @@
+X1000
+Dzieciom dano do wyboru zeszyty z bajkowymi postaciami na okładkach: Kubusiem Puchatkiem, Smerfami bądź Świnką Peppą. Każdy z zeszytów może być w kratkę lub w linie. W jaki sposób obliczysz, ile różnych zeszytów ma każde dziecko do wyboru? Trzeba skorzystać z:
+zasady iloczynu
+wzoru Stirlinga
+kombinacji z powtórzeniami
+permutacji bez powtórze

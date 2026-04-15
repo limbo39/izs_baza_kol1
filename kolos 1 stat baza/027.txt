@@ -1,0 +1,5 @@
+X010
+Rozkład opisujący prawdopodobieństwo zajścia pewnej liczby "sukcesów" w n niezależnych losowaniach (n>1) pomiędzy dwoma zdarzeniami (zwanych zwyczajowo "sukces" i "porażka") to rozkład:
+Bernoulliego
+dwumianowy
+równomierny

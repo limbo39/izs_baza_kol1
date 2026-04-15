@@ -1,0 +1,7 @@
+X10001
+Metoda momentów to:
+metoda wyznaczania estymatorów parametrów rozkładu
+metoda polegająca na szukaniu maksimum iloczynu funkcji gęstości
+metoda estymacji funkcji gęstości prawdopodobieństwa
+metoda wyznaczania dystrybuanty
+metoda polegająca na przyrównywaniu momentów teoretycznych rozkładu do momentów próbkowych tych samych rzędów

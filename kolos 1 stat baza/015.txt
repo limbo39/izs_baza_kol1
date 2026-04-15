@@ -1,0 +1,5 @@
+X010
+Czy całka z funkcji gęstości po argumentach od minus nieskończoności do p ma wartość równą dystrybuancie w punkcie p?
+Nie zawsze
+Tak
+Nie

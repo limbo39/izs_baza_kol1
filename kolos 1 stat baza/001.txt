@@ -1,0 +1,8 @@
+X10001
+Jakie założenia musi spełniać ciąg zmiennych losowych, aby zaszło Centralne
+twierdzenie graniczne?
+zmienne losowe muszą być niezależne
+średnia próbkowa wyznaczona na podstawie n pierwszych zmiennych losowych z tego ciągu musi dążyć do zera
+obciążenie estymatora musi wynosić zero
+zmienne losowe muszą mieć rozkład normalny o średniej μ$iwariancji\sigma^2$$
+zmienne losowe muszą być mieć ten sam rozkład

@@ -1,0 +1,6 @@
+X0001
+Statystyka to:
+wektor estymatorów
+próba losowa
+wartość prawdopodobieństwa z przedziału od 0 do 1
+funkcja przypisująca wartości próbie losowej

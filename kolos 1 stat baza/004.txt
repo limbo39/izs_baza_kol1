@@ -1,0 +1,7 @@
+X01010
+Metoda największej wiarygodności to:
+metoda estymacji funkcji masy prawdopodobieństwa
+metoda polegająca na szukaniu maksimum iloczynu funkcji gęstości
+metoda polegająca na szukaniu maksimum momentów
+metoda wyznaczania estymatorów parametrów rozkładu
+metoda wyznaczania dystrybuanty

@@ -1,0 +1,10 @@
+X01101001
+Jakimi własnościami charakteryzuje się dystrybuanta dowolnego rozkładu?
+dystrybuanta jest funkcją malejącą
+dystrybuanta w plus nieskończoności wynosi 1
+dystrybuanta w minus nieskończoności wynosi 0
+dystrybuanta w minus nieskończoności wynosi 1
+dystrybuanta jest funkcją niemalejącą
+dystrybuanta jest funkcją ciągłą
+dystrybuanta w plus nieskończoności wynosi 0
+dystrybuanta jest funkcją prawostronnie ciągłą

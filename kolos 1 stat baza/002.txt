@@ -1,0 +1,7 @@
+X10010
+Jeżeli ciąg zmiennych losowych X1,X2,...,Xn zbiega do zmiennej losowej X z prawdopodobieństwem jeden, to wtedy zachodzi także:
+zbieżność według rozkładu dla tego ciągu
+twierdzenie o próbkowaniu
+równość X=X1=X2=...=Xn
+zbieżność według prawdopodobieństwa dla tego ciągu
+twierdzenie de Moivre'a - Laplace'a

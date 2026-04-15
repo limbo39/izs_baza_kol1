@@ -1,0 +1,6 @@
+X0001
+Prawdopodobieństwo całkowite jest definiowane dla:
+to zdarzenie warunkowe
+tylko dla zdarzeń niezależnych
+tylko dla iloczynu zdarzeń losowych
+tylko dla podziału przestrzeni zdarzeń elementarnych

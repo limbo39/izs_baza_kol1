@@ -1,0 +1,8 @@
+X100000
+Gra "Lotto" polega na wyborze 6 liczb z 49. W jaki sposób obliczysz, ile podzbiorów liczb może zostać wylosowanych? Trzeba skorzystać z:
+kombinacji bez powtórzeń 
+kombinacji z powtórzeniami
+zasady iloczynu
+permutacji z powtórzeniami
+wariacji z powtórzeniami
+wzoru Stirlinga

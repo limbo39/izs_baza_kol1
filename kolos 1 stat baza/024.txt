@@ -1,0 +1,6 @@
+X0100
+Niech dyskretna zmienna losowa X przyjmuje wartości -3, -2, 4, 5 z równymi prawdopodobieństwami 1/4. Ile wynosi funkcja masy prawdopodobieństwa dla argumentu równego -2?
+-1
+1/4
+1
+-2/4

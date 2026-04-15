@@ -1,0 +1,6 @@
+X0010
+Operacją z zakresu kombinatoryki nie jest:
+permutacja
+kombinacja
+wariancja
+wariacja

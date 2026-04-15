@@ -1,0 +1,5 @@
+X010
+Czy dowolna funkcja, której całka po całej przestrzeni wynosi jeden, jest gęstością pewnego rozkładu prawdopodobieństwa?
+Nie
+Tak
+Może być gęstością, ale nie zawsze jest

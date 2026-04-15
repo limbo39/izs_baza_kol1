@@ -1,0 +1,6 @@
+X0100
+Aksjomatem rachunku prawdopodobieństwa nie jest:
+dla dowolnego ciągu parami rozłącznych zdarzeń prawdopodobieństwo przeliczalnej sumy zdarzeń jest równe przeliczalnej sumie prawdopodobieństw tych zdarzeń
+prawdopodobieństwo iloczynu zdarzeń jest równe iloczynowi prawdopodobieństw tych zdarzeń
+prawdopodobieństwa dowolnego zdarzenia jest większe lub równe zero, oraz mniejsze lub równe jeden
+prawdopodobieństwo dla zdarzenia będącego zbiorem wszystkich zdarzeń elementarnych wynosi jeden

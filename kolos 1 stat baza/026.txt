@@ -1,0 +1,6 @@
+X0100
+Dwa zdarzenia są niezależne, jeżeli:
+to zdarzenie warunkowe
+prawdopodobieństwo ich iloczynu jest równe iloczynowi ich prawdopodobieństw
+jedno zdarzenie jest następstwem drugiego
+prawdopodobieństwo ich sumy jest równe sumie ich prawdopodobieństw

@@ -1,0 +1,7 @@
+X10000
+Wiemy, że zmienna losowa ma rozkład wykładniczy, a jej wariancja wynosi 1/25. Ile wynosi jej wartość oczekiwana?
+1/5
+1/20
+1/3
+25
+5

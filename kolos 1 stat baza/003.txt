@@ -1,0 +1,7 @@
+X01010
+Średnia arytmetyczna to:
+estymator obciążony wariancji
+estymator nieobciążony wartości oczekiwanej
+estymator obciążony wartości oczekiwanej
+estymator zgodny wartości oczekiwanej
+metoda wyznaczania dystrybuanty

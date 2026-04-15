@@ -1,0 +1,8 @@
+X110010
+Niech (X1,X2,...,Xn) to próba losowa. Wtedy Xi:
+mają ten sam rozkład
+to zmienne losowe
+nie mają rozkładu
+mają różne rozkłady dla każdego i
+są niezależne
+są zależne

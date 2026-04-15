@@ -1,0 +1,6 @@
+X0100
+Średnia arytmetyczna wartości przyjmowanych przez próbę losową to:
+estymator wariancji
+estymator średniej
+estymator skośności
+estymator próbkowy

@@ -1,0 +1,6 @@
+X0001
+Centralne twierdzenie graniczne mówi, że:
+rozkład średniej próbkowej zbiega do rozkładu jednostajnego
+średnia próbkowa nie zbiega do wartości oczekiwanej
+średnia próbkowa zbiega do wartości oczekiwanej z prawdopodobieństwem 1
+rozkład średniej próbkowej zbiega do rozkładu normalnego

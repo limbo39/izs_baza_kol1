@@ -1,0 +1,7 @@
+X01001
+Rozkład empiryczny można opisać za pomocą:
+funkcji masy prawdopodobieństwa
+histogramu
+dystrybuanty
+gęstości prawdopodobieństwa
+dystrybuanty empiryczne

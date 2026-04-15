@@ -1,0 +1,5 @@
+X001
+Wzór Stirlinga pozwala na przybliżenie liczby:
+wariacji z powtórzeniami
+kombinacji
+permutacji
